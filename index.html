@@ -3,59 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Ben Yamna's student portfolio, skills, projects, and contact information.">
   <title>Mohamed Ben Yamna | Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="identity">
+      <h1>Mohamed Ben Yamna</h1>
+      <p>Student in Tunisia | LBC</p>
+    </div>
 
-  <header>
-    <h1>Mohamed</h1>  
-    <nav id="nav">
+    <nav class="nav" id="nav" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button id="themeBtn">Dark mode</button>
+
+    <div class="header-actions">
+      <button class="theme-button" id="themeBtn" type="button" aria-pressed="false">Dark mode</button>
+      <button class="menu-button" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
   </header>
 
   <main>
-    <section id="about" class="reveal">
+    <section class="card reveal" id="about">
       <h2>About</h2>
-      <p>I'm Mohamed Ben Yamna, a student in Tunisia studying LBC. I'm interested in web development and software engineering. I've worked on several small projects, and I'm always learning new skills.</p>
+      <p>I’m Mohamed Ben Yamna, a student in Tunisia studying LBC. I’m interested in web development and software engineering. I’ve worked on several small projects, and I’m always learning new skills.</p>
     </section>
 
-    <section id="skills" class="reveal">
+    <section class="card reveal" id="skills">
       <h2>Skills</h2>
-      <p><ul>
-  <li>Languages: Arabic (native), English (fluent), French (school level)</li>
-  <li>Programming: Python (including pandas), SQL, Java, C (Java and C are in progress)</li>
-  <li>Web: HTML, CSS, JavaScript</li>
-  <li>Mobile: Flutter and Dart (personal app with Firebase)</li>
-  <li>Tools: GitHub, Microsoft Office</li>
-  <li>Soft skills: Teamwork, presentations, editing and proofreading</li>
-</ul></p>
+      <ul class="skills-list">
+        <li>Languages: Arabic (native), English (fluent), French (school level)</li>
+        <li>Programming: Python, pandas, SQL, Java, and C (Java and C are in progress)</li>
+        <li>Web: HTML, CSS, and JavaScript</li>
+        <li>Mobile: Flutter and Dart (personal app with Firebase)</li>
+        <li>Tools: GitHub and Microsoft Office</li>
+        <li>Soft skills: Teamwork, presentations, editing, and proofreading</li>
+      </ul>
     </section>
 
-    <section id="projects" class="reveal">
+    <section class="card reveal" id="projects">
       <h2>Projects</h2>
-      <div class="project-card reveal">
-  <h3>Android File Explorer</h3>
-  <p>A personal Android app built with Flutter and Dart, similar to a cloud drive. It compresses files to reduce their size and uses metadata-based search for faster results. Firebase is used for the backend.</p>
-  <p><strong>Tools:</strong> Flutter, Dart, Firebase</p>
-</div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Android File Explorer</h3>
+          <p>A personal Android app that compresses files to reduce their size and uses metadata-based search. Firebase is used for the backend.</p>
+          <p class="tools">Tools: Flutter, Dart, Firebase</p>
+          <a href="#" aria-label="Add the GitHub link for Android File Explorer">GitHub project link</a>
+        </article>
+
+      </div>
     </section>
 
-    <section id="contact" class="reveal">
+    <section class="card reveal" id="contact">
       <h2>Contact</h2>
-      <p>your.email@example.com</p>
+      <div class="contact-links">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
     </section>
   </main>
 
   <footer>
     <p>© <span id="year"></span> Mohamed Ben Yamna</p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
